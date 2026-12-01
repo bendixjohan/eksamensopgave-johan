@@ -529,34 +529,3 @@ box-sizing: border-box;
     font-weight: 500;
 }
 
-
-
-
-
-
-
-
-/* KNAPPEN MED PLUS */
-figure button{
-    position: absolute;
-    bottom: 30px;
-    right: 30px;
-
-    width: 40px;
-    height: 40px;
-
-    border-radius: 50%;
-    border: none;
-
-    background-color: white;
-    color: black;
-
-    font-size: 35px;
-    cursor: pointer;
-
-    bottom: 20px;
-}
-
-figure button:hover { 
-    transform: scale(1.2)
-}
