@@ -475,38 +475,66 @@ box-sizing: border-box;
 
 
 
-main {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    padding: 10px;
-}
+/* Billedkort */
 
-figure{
-    margin: 0;
+.picture-card {
     position: relative;
     flex: 0 0 auto;
+    width: 19%;
+    min-width: 230px;
+    margin: 0;
 }
 
-figcaption{
-    font-size: 20px;
-    font-weight: bold;
-    position: absolute;
-    bottom: 30px;
-    color: white;
-    padding: 10px;
-    text-align: center;
-    left: 50%;
-    transform: translate(-50%);
-    white-space: nowrap;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
 
-figcaption span{
+/* Billeder */
+
+.picture-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
     display: block;
-    /* DENNE GØR AT TEKSTEN ER UNDER HINANDEN*/ 
 }
+
+
+/* Billedtekst */
+
+.picture-card figcaption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 10px 5px 35px;
+    text-align: center;
+    color: black;
+    font-size: 12px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.9),
+        transparent
+    );
+}
+
+
+/* Teksten placeres under hinanden */
+
+.picture-card figcaption strong {
+    display: block;
+    font-weight: 700;
+}
+
+.picture-card figcaption span {
+    display: block;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
 
 /* KNAPPEN MED PLUS */
 figure button{
