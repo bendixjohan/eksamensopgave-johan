@@ -473,7 +473,15 @@ box-sizing: border-box;
 }
 
 
+/* Flexbox til cards */
 
+.picture-list {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+}
 
 /* Billedkort */
 
@@ -528,4 +536,5 @@ box-sizing: border-box;
     display: block;
     font-weight: 500;
 }
+
 
