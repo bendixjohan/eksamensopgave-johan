@@ -218,7 +218,7 @@ box-sizing: border-box;
 }
 
 
-/* PRODUKt SEKTION */
+/* PRODUKT SEKTION */
 
 .products {
     font-family: 'Montserrat', sans-serif;
@@ -227,14 +227,14 @@ box-sizing: border-box;
     padding: 60px 3%;
 }
 
-.products h2 {
+h2 {
     font-size: 64px;
     font-weight: 600;
     text-align: center;
     margin: 0 0 20px;
 }
 
-.products > h3 {
+h3 {
     font-size: 36px;
     font-weight: normal;
     text-align: center;
@@ -455,23 +455,13 @@ box-sizing: border-box;
 
 /* Overskrift */
 
-.picture-header {
-    text-align: center;
+.picture-section h2 {
     margin-bottom: 30px;
 }
 
-.picture-header h2 {
-    font-size: 40px;
-    font-weight: 600;
-    line-height: 1.2;
-    color: black;
-    margin: 0;
-}
-
-.picture-header h2 span {
+.picture-section h2 span {
     display: block;
 }
-
 
 /* Flexbox til cards */
 
@@ -488,8 +478,8 @@ box-sizing: border-box;
 .picture-card {
     position: relative;
     flex: 0 0 auto;
-    width: 19%;
-    min-width: 230px;
+    width: 31%;
+    min-width: 300px;
     margin: 0;
 }
 
@@ -498,7 +488,7 @@ box-sizing: border-box;
 
 .picture-card img {
     width: 100%;
-    height: 300px;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
     display: block;
 }
@@ -512,14 +502,15 @@ box-sizing: border-box;
     left: 0;
     width: 100%;
 
-    padding: 10px 5px 35px;
+    padding: 20px 10px 80px;
     text-align: center;
-    color: black;
-    font-size: 12px;
+    color: var(--color2);
+    font-size: 30px;
+    line-height: 1.2;
 
     background: linear-gradient(
         to bottom,
-        rgba(255, 255, 255, 0.9),
+        rgba(255, 255, 255, 0.95),
         transparent
     );
 }
@@ -534,7 +525,7 @@ box-sizing: border-box;
 
 .picture-card figcaption span {
     display: block;
-    font-weight: 500;
+    font-weight: 600;
 }
 
 
