@@ -7,35 +7,290 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<section class="hero-section">
-    <div class="hero-text">
-        <h1 id="hero-overskrift">
-            <span>Train smarter</span>
-            <span>Recover better</span>
-        </h1>
 
-        <p>
-            Track your sleep, recovery and performance
-            with real-time insights designed to help you
-            reach your full potential.
-        </p>
 
-        <div class="hero-btns">
-            <buttom class="primary-cta">
-                Get PULSE
-            </buttom>
-
-            <buttom class="secondary-cta">
-                Explore features
-            </buttom>
-        </div> 
-    </div>
-
-    <img class="hero-image" src="img/hero-billede.png">
-
-</section>
 
 <body>
-    
+    <header>
+        <!--AT DEN SORTE KNAP ER I TOPPEN-->
+        <div class="header"> 
+
+            <!--LOGO-->
+            <div class="header-left">
+                <img class="header-logo" src="img/logo.png" alt="PULSE logo">
+            </div>
+
+            <!--NAVBAR--> 
+            <nav class="navbar">
+
+            <a class="pulse-pro">
+                Pulse
+                <span>Pro</span>
+            </a>
+
+            <button class="menu-button" type="button">
+                <img src="img/menu.png" alt="Menu">
+            </button>
+
+            <a class="contact">
+                Contact
+            </a>
+
+            </nav>
+        
+
+
+            <div class="header-right">
+
+                <img class="header-icon"
+                src="img/cart-icon.png">
+
+                <img class="header-icon"
+                src="img/profile-icon.png">
+
+                <a class="get-started">Get started</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="hero-section">
+        <div class="hero-text">
+            <h1 id="hero-overskrift">
+                <span>Train smarter</span>
+                <span>Recover better</span>
+            </h1>
+
+            <p>
+                Track your sleep, recovery and performance
+                with real-time insights designed to help you
+                reach your full potential.
+            </p>
+
+            <div class="hero-btns">
+                <button class="primary-cta">
+                    Get PULSE
+                </button>
+
+                <button class="secondary-cta">
+                    Explore features
+                </button>
+            </div> 
+        </div>
+
+        <img class="hero-image" src="img/hero-billede.png">
+
+    </section>
+
+
+    <section class="products">
+
+        <h2>Choose your Pulse</h2>
+
+        <h3>All models include</h3>
+
+        <!-- Features -->
+
+        <ul class="features">
+
+            <li class="feature">
+                <img src="img/heart-icon.png" alt="">
+                <p>Precise Readings</p>
+            </li>
+
+            <li class="feature">
+                <img src="img/battery-icon.png" alt="">
+                <p>10 Days Batterylife</p>
+            </li>
+
+            <li class="feature">
+                <img src="img/strap-icon.png" alt="">
+                <p>Adjustable Strap</p>
+            </li>
+
+            <li class="feature">
+                <img src="img/water-icon.png" alt="">
+                <p>5 ATM Waterproof</p>
+            </li>
+
+        </ul>
+
+
+        <!-- Products -->
+
+        <div class="product-list">
+
+            <!-- PULSE Sport -->
+
+            <article class="product-card">
+
+                <img class="product-image-sport"
+            id="sport-image"
+            src="img/pulse-sport-black.png"
+            alt="PULSE Sport with a black fabric strap">
+
+                <div class="product-info">
+
+                    <ul class="product-colors">
+                        <li>
+                            <button class="color-black"
+                                id="sport-black"
+                                type="button"
+                                aria-label="Black">
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="color-green"
+                                id="sport-green"
+                                type="button"
+                                aria-label="Green">
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="color-grey"
+                                id="sport-grey"
+                                type="button"
+                                aria-label="Grey">
+                            </button>
+                        </li>
+                    </ul>
+
+                <h3>PULSE Sport</h3>
+
+                <p class="product-variant" id="sport-variant">
+                Graphite black
+                </p>
+
+                <p class="product-price">1.299 kr.</p>
+
+                <div class="product-buttons">
+                    <a class="buy-button">Buy Sport</a>
+                    <a class="read-button">Read more</a>
+                </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PULSE Life -->
+
+            <article class="product-card">
+
+                <img class="product-image-life"
+                    id="life-image"
+                    src="img/pulse-premium-laeder-sort.png"
+                    alt="PULSE Life with a black leather strap">
+
+                <div class="product-info">
+
+                    <ul class="product-colors">
+                        <li>
+                            <button class="color-black"
+                                id="life-black"
+                                type="button"
+                                aria-label="Black">
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="color-blue"
+                                id="life-blue"
+                                type="button"
+                                aria-label="Blue">
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="color-red"
+                                id="life-red"
+                                type="button"
+                                aria-label="Red">
+                            </button>
+                        </li>
+                    </ul>
+
+                <h3>PULSE Life</h3>
+
+                <p class="product-variant" id="life-variant">
+                    Graphite black
+                </p>
+
+                <p class="product-price">1.499 kr.</p>
+
+                <div class="product-buttons">
+                    <a class="buy-button">Buy Life</a>
+                    <a class="read-button">Read more</a>
+                </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PULSE Premium -->
+
+            <article class="product-card">
+
+                <img class="product-image-premium"
+                    id="premium-image"
+                    src="img/pulse-premium-metal-sort.png"
+                    alt="PULSE Premium with a black metal mesh strap">
+
+                <div class="product-info">
+
+                    <ul class="product-colors">
+                        <li>
+                            <button class="color-black"
+                                id="premium-black"
+                                type="button"
+                                aria-label="Black">
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="color-gold"
+                                id="premium-gold"
+                                type="button"
+                                aria-label="Gold">
+                        </button>
+                        </li>
+
+                        <li>
+                            <button class="color-silver"
+                                id="premium-silver"
+                                type="button"
+                                aria-label="Silver">
+                            </button>
+                        </li>
+                    </ul>
+
+                    <h3>PULSE Premium</h3>
+
+                    <p class="product-variant" id="premium-variant">
+                        Graphite black
+                    </p>
+
+                    <p class="product-price">1.799 kr.</p>
+
+                    <div class="product-buttons">
+                    <a class="buy-button">Buy Premium</a>
+                    <a class="read-button">Read more</a>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>  
 </body>
 </html>
