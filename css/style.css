@@ -442,3 +442,93 @@ box-sizing: border-box;
     color: var(--color2);
     border: 1px solid var(--color2);
 }
+
+/* BILLED SEKTION */
+
+.picture-section {
+    background-color: transparent;
+    color: black;
+    padding: 40px 15px 80px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* Overskrift */
+
+.picture-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.picture-header h2 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: black;
+    margin: 0;
+}
+
+.picture-header h2 span {
+    display: block;
+}
+
+
+
+
+main {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px;
+}
+
+figure{
+    margin: 0;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+figcaption{
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    bottom: 30px;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    left: 50%;
+    transform: translate(-50%);
+    white-space: nowrap;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+figcaption span{
+    display: block;
+    /* DENNE GØR AT TEKSTEN ER UNDER HINANDEN*/ 
+}
+
+/* KNAPPEN MED PLUS */
+figure button{
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: white;
+    color: black;
+
+    font-size: 35px;
+    cursor: pointer;
+
+    bottom: 20px;
+}
+
+figure button:hover { 
+    transform: scale(1.2)
+}
