@@ -533,4 +533,31 @@ h3 {
     font-weight: 600;
 }
 
+/* APP SECTION */
 
+.app-section {
+
+    background-color: var(--color2);
+    color: var(--color1);
+    padding: 60px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.app-section h2 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.app-section h2 span {
+    display: block;
+}
+
+.app-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
