@@ -1,115 +1,149 @@
 "use strict";
 
-// PULSE SPORT
+"use strict";
 
-const sportImage = document.getElementById("sport-image");
-const sportVariant = document.getElementById("sport-variant");
+// ARRAY MED PRODUKTVARIANTER
 
-const sportBlack = document.getElementById("sport-black");
-const sportGreen = document.getElementById("sport-green");
-const sportGrey = document.getElementById("sport-grey");
+const products = [
 
+    // PULSE SPORT
 
-// Sport - Black
+    {
+        model: "sport",
+        name: "PULSE Sport",
+        color: "Graphite black",
+        price: 1299,
+        image: "img/pulse-sport-black.png",
+        button: "sport-black",
+        default: true
+    },
 
-sportBlack.addEventListener("click", function () {
-    sportImage.src = "img/pulse-sport-black.png";
-    sportImage.alt = "PULSE Sport with a black fabric strap";
-    sportVariant.textContent = "Graphite black";
-});
+    {
+        model: "sport",
+        name: "PULSE Sport",
+        color: "Forest green",
+        price: 1299,
+        image: "img/pulse-sport-green.png",
+        button: "sport-green",
+        default: false
+    },
 
-
-// Sport - Green
-
-sportGreen.addEventListener("click", function () {
-    sportImage.src = "img/pulse-sport-green.png";
-    sportImage.alt = "PULSE Sport with a green fabric strap";
-    sportVariant.textContent = "Forest green";
-});
-
-
-// Sport - Grey
-
-sportGrey.addEventListener("click", function () {
-    sportImage.src = "img/pulse-sport-grey.png";
-    sportImage.alt = "PULSE Sport with a grey fabric strap";
-    sportVariant.textContent = "Stone grey";
-});
-
-
-
-
-// PULSE LIFE
-
-const lifeImage = document.getElementById("life-image");
-const lifeVariant = document.getElementById("life-variant");
-
-const lifeBlack = document.getElementById("life-black");
-const lifeBlue = document.getElementById("life-blue");
-const lifeRed = document.getElementById("life-red");
+    {
+        model: "sport",
+        name: "PULSE Sport",
+        color: "Stone grey",
+        price: 1299,
+        image: "img/pulse-sport-grey.png",
+        button: "sport-grey",
+        default: false
+    },
 
 
-// Life - Black
+    // PULSE LIFE
 
-lifeBlack.addEventListener("click", function () {
-    lifeImage.src = "img/pulse-premium-laeder-sort.png";
-    lifeImage.alt = "PULSE Life with a black leather strap";
-    lifeVariant.textContent = "Graphite black";
-});
+    {
+        model: "life",
+        name: "PULSE Life",
+        color: "Graphite black",
+        price: 1499,
+        image: "img/pulse-premium-laeder-sort.png",
+        button: "life-black",
+        default: true
+    },
 
+    {
+        model: "life",
+        name: "PULSE Life",
+        color: "Midnight blue",
+        price: 1499,
+        image: "img/pulse-premium-laeder-blaa.png",
+        button: "life-blue",
+        default: false
+    },
 
-// Life - Blue
-
-lifeBlue.addEventListener("click", function () {
-    lifeImage.src = "img/pulse-premium-laeder-blaa.png";
-    lifeImage.alt = "PULSE Life with a blue leather strap";
-    lifeVariant.textContent = "Midnight blue";
-});
-
-
-// Life - Red
-
-lifeRed.addEventListener("click", function () {
-    lifeImage.src = "img/pulse-premium-laeder-roed.png";
-    lifeImage.alt = "PULSE Life with a red leather strap";
-    lifeVariant.textContent = "Burgundy red";
-});
-
-
-
-
-// PULSE PREMIUM
-
-const premiumImage = document.getElementById("premium-image");
-const premiumVariant = document.getElementById("premium-variant");
-
-const premiumBlack = document.getElementById("premium-black");
-const premiumGold = document.getElementById("premium-gold");
-const premiumSilver = document.getElementById("premium-silver");
+    {
+        model: "life",
+        name: "PULSE Life",
+        color: "Burgundy red",
+        price: 1499,
+        image: "img/pulse-premium-laeder-roed.png",
+        button: "life-red",
+        default: false
+    },
 
 
-// Premium - Black
+    // PULSE PREMIUM
 
-premiumBlack.addEventListener("click", function () {
-    premiumImage.src = "img/pulse-premium-metal-sort.png";
-    premiumImage.alt = "PULSE Premium with a black metal strap";
-    premiumVariant.textContent = "Graphite black";
-});
+    {
+        model: "premium",
+        name: "PULSE Premium",
+        color: "Graphite black",
+        price: 1799,
+        image: "img/pulse-premium-metal-sort.png",
+        button: "premium-black",
+        default: true
+    },
+
+    {
+        model: "premium",
+        name: "PULSE Premium",
+        color: "Champagne gold",
+        price: 1799,
+        image: "img/pulse-premium-metal-guld.png",
+        button: "premium-gold",
+        default: false
+    },
+
+    {
+        model: "premium",
+        name: "PULSE Premium",
+        color: "Silver",
+        price: 1799,
+        image: "img/pulse-premium-metal-soelv.png",
+        button: "premium-silver",
+        default: false
+    }
+
+];
 
 
-// Premium - Gold
+// FUNKTION TIL OPDATERING AF PRODUKTKORT
 
-premiumGold.addEventListener("click", function () {
-    premiumImage.src = "img/pulse-premium-metal-guld.png";
-    premiumImage.alt = "PULSE Premium with a gold metal strap";
-    premiumVariant.textContent = "Champagne gold";
-});
+function updateProduct(product) {
+
+    const image = document.getElementById(product.model + "-image");
+    const name = document.getElementById(product.model + "-name");
+    const color = document.getElementById(product.model + "-variant");
+    const price = document.getElementById(product.model + "-price");
+
+    image.src = product.image;
+    image.alt = product.name + " - " + product.color;
+
+    name.textContent = product.name;
+    color.textContent = product.color;
+    price.textContent = product.price.toLocaleString("da-DK") + " kr.";
+
+}
 
 
-// Premium - Silver
+// FOREACH TIL COLORPICKER
 
-premiumSilver.addEventListener("click", function () {
-    premiumImage.src = "img/pulse-premium-metal-soelv.png";
-    premiumImage.alt = "PULSE Premium with a silver metal strap";
-    premiumVariant.textContent = "Silver";
+products.forEach(function (product) {
+
+    const button = document.getElementById(product.button);
+
+    button.addEventListener("click", function () {
+
+        updateProduct(product);
+
+    });
+
+    // Viser standardvarianten ved indlæsning
+
+    if (product.default === true) {
+
+        updateProduct(product);
+
+    }
+
 });
